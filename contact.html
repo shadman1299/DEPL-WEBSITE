@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Dharmraj Enterprise Pvt. Ltd. (DEPL)</title>
+  <meta name="description" content="Premium wooden pallets manufacturer | Two-Way & Four-Way | Valsad, Gujarat" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/logo.jpg" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="brand">
+      <img src="assets/logo.jpg" alt="DEPL logo" />
+      <div class="brand-text">
+        <strong>Dharmraj Enterprise</strong>
+        <span>Pvt. Ltd.</span>
+      </div>
+    </a>
+    <button id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav id="nav" class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html" class="cta">Contact</a>
+    </nav>
+  </header>
+  <main>
+
+<section class="page-hero small">
+  <h1>Contact Us</h1>
+  <p>We respond quickly—reach out for pricing & lead times.</p>
+</section>
+<section class="container contact-grid">
+  <form id="contactForm" novalidate>
+  <label>Full Name
+    <input type="text" name="name" required placeholder="Your name" />
+  </label>
+
+  <label>Email
+    <input type="email" name="email" required placeholder="you@example.com" />
+  </label>
+
+  <label>Phone
+    <input type="tel" name="phone" placeholder="+91 XXXXX XXXXX" />
+  </label>
+
+  <label>Message
+    <textarea name="message" rows="5" required placeholder="Tell us what you need…"></textarea>
+  </label>
+
+  <button type="submit" class="btn">Send Message</button>
+  <p id="formStatus" class="status" role="status" aria-live="polite"></p>
+</form>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script>
+  // Initialize EmailJS with your Public Key
+  emailjs.init("bibOm-UZFKBcogP3V"); // Replace with your actual Public Key
+</script>
+
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault(); // prevent default form submission
+
+    emailjs.sendForm("service_k5lmw5i", "template_80pzj5s", this)
+      .then(function() {
+        alert("✅ Your message has been sent successfully!");
+        document.getElementById("contactForm").reset();
+      }, function(error) {
+        alert("❌ Oops! Something went wrong. Please try again.");
+        console.log("EmailJS Error:", error);
+      });
+});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script>
+  // Initialize EmailJS with your Public Key
+  emailjs.init("bibOm-UZFKBcogP3V"); // Replace with your actual Public Key
+</script>
+
+
+
+
+
+  <aside class="contact-info">
+    <h3>Reach us</h3>
+    <ul>
+      <li><strong>Phone:</strong> <a href="tel:+919825015407">+91 98250 15407</a></li>
+      <li><strong>Email:</strong> <a href="mailto:dharmraj.sales@gmail.com">dharmraj.sales@gmail.com</a></li>
+      <li><strong>Address:</strong> S. No. 2501/1/1, Village: Morvada, Valsad Khergam Road, Dist.: Valsad, Gujarat</li>
+    </ul>
+    <div class="map-wrap">
+      <iframe title="Map to Valsad, Gujarat" src="https://maps.google.com/maps?q=Valsad%20Gujarat&t=&z=11&ie=UTF8&iwloc=&output=embed"></iframe>
+    </div>
+  </aside>
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h4>Dharmraj Enterprise Pvt. Ltd.</h4>
+        <p>Manufacturer of premium <strong>WOODEN PALLETS</strong><br/>Two-Way & Four-Way</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+919825015407">+91 98250 15407</a></li>
+          <li><a href="mailto:dharmraj.sales@gmail.com">dharmraj.sales@gmail.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Address</h4>
+        <p>S. No. 2501/1/1, Village: Morvada,<br/>Valsad Khergam Road, Dist.: Valsad, Gujarat</p>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year"></span> Dharmraj Enterprise Pvt. Ltd. All rights reserved.<br>
+    Designed & Developed By <a href="https://www.linkedin.com/in/shadman-khan-606aab258">Shadman Khan</a>
+    </p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
